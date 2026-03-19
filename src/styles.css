@@ -404,7 +404,8 @@ a {
 
 .benefit-grid,
 .service-grid,
-.steps-grid {
+.steps-grid,
+.growth-grid {
   display: grid;
   gap: 18px;
 }
@@ -530,6 +531,92 @@ a {
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
+.growth-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(300px, 0.65fr);
+  gap: 18px;
+}
+
+.growth-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.growth-card,
+.growth-summary {
+  border: 1px solid rgba(20, 49, 46, 0.08);
+  background: var(--surface);
+  backdrop-filter: blur(18px);
+  box-shadow: var(--shadow);
+  border-radius: var(--radius-lg);
+}
+
+.growth-card {
+  padding: 24px;
+}
+
+.growth-card-accent,
+.growth-summary {
+  background: linear-gradient(180deg, rgba(15, 118, 110, 0.1) 0%, rgba(255, 255, 255, 0.86) 100%);
+}
+
+.growth-tag {
+  display: inline-flex;
+  margin-bottom: 16px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.growth-card h3,
+.growth-summary h3 {
+  margin: 0 0 12px;
+  font-size: 26px;
+}
+
+.growth-card p,
+.growth-summary p,
+.growth-points li {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.growth-summary {
+  padding: 28px;
+  align-self: start;
+  position: sticky;
+  top: 20px;
+}
+
+.growth-points {
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 14px;
+}
+
+.growth-points li {
+  position: relative;
+  padding-left: 22px;
+}
+
+.growth-points li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 11px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
 .step-card {
   min-height: 170px;
 }
@@ -615,13 +702,16 @@ a {
   .service-grid,
   .equipment-layout,
   .steps-grid,
-  .contact-card-main {
+  .contact-card-main,
+  .growth-layout,
+  .growth-grid {
     grid-template-columns: 1fr 1fr;
   }
 
   .hero-grid,
   .equipment-layout,
-  .contact-card-main {
+  .contact-card-main,
+  .growth-layout {
     grid-template-columns: 1fr;
   }
 
@@ -648,7 +738,8 @@ a {
   .benefit-grid,
   .service-grid,
   .steps-grid,
-  .contact-card-main {
+  .contact-card-main,
+  .growth-grid {
     grid-template-columns: 1fr;
   }
 
@@ -667,7 +758,9 @@ a {
   .equipment-panel,
   .quote-card,
   .step-card,
-  .contact-card-main {
+  .contact-card-main,
+  .growth-card,
+  .growth-summary {
     padding: 20px;
   }
 
@@ -721,8 +814,14 @@ a {
   .visual-caption strong,
   .benefit-card h3,
   .service-card h3,
-  .equipment-panel h3 {
+  .equipment-panel h3,
+  .growth-card h3,
+  .growth-summary h3 {
     font-size: 22px;
+  }
+
+  .growth-summary {
+    position: static;
   }
 
   .price-row {
