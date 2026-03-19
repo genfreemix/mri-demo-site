@@ -9,9 +9,246 @@
     />
     <title>МРТ Магадан — демо-концепт</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <script type="module" src="/src/main.jsx"></script>
+    <link rel="stylesheet" href="/src/styles.css" />
   </head>
   <body>
-    <div id="root"></div>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="topbar">
+          <div>
+            <p class="eyebrow">Демо-концепт для Медицинского центра МРТ-Магадан</p>
+            <p class="topbar-copy">г. Магадан, пр-кт Карла Маркса, 63 • пн–пт: 9:00–18:00</p>
+          </div>
+          <a class="phone-chip" href="tel:+74132652151">+7 (4132) 65-21-51</a>
+        </div>
+
+        <nav class="hero-nav" aria-label="Навигация по странице">
+          <a href="#services">Услуги</a>
+          <a href="#equipment">Оборудование</a>
+          <a href="#prices">Цены</a>
+          <a href="#contacts">Контакты</a>
+        </nav>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="status-pill">Открытый МРТ-центр для взрослых и детей</span>
+            <h1>Современный сайт для услуги МРТ, который выглядит убедительно уже на первой встрече</h1>
+            <p class="lead">
+              Концепт собран на основе действующего сайта центра в Магадане и показывает, как можно
+              упаковать медицинскую услугу в ясный, современный и мобильный формат.
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="#contacts">Записаться на исследование</a>
+              <a class="button button-secondary" href="#prices">Посмотреть цены</a>
+            </div>
+
+            <div class="hero-facts">
+              <div>
+                <strong>от 5 900 ₽</strong>
+                <span>базовые исследования</span>
+              </div>
+              <div>
+                <strong>Hitachi Aperto</strong>
+                <span>открытый томограф 0,4 Тл</span>
+              </div>
+              <div>
+                <strong>320° доступ</strong>
+                <span>более комфортное обследование</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual-card">
+            <div class="ring-visual" aria-hidden="true">
+              <div class="ring-outer"></div>
+              <div class="ring-middle"></div>
+              <div class="ring-core"></div>
+              <div class="ring-glow"></div>
+            </div>
+
+            <div class="visual-caption">
+              <span>Оборудование</span>
+              <strong>Комфортная МР-диагностика в открытом пространстве</strong>
+              <p>Подходит для пациентов, которым важно снизить тревожность и чувствовать себя свободнее.</p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="section section-intro">
+          <div class="section-heading compact">
+            <p class="eyebrow">Что показывает этот демо-сайт</p>
+            <h2>Не просто обновлённый дизайн, а новая подача медицинской услуги</h2>
+          </div>
+          <div class="benefit-grid">
+            <article class="benefit-card">
+              <h3>Современная подача услуги</h3>
+              <p>Сайт объясняет пациенту, что именно исследуется, сколько это стоит и как быстро записаться.</p>
+            </article>
+            <article class="benefit-card">
+              <h3>Фокус на доверии</h3>
+              <p>На первом экране сразу видны адрес, телефоны, график работы и преимущества оборудования.</p>
+            </article>
+            <article class="benefit-card">
+              <h3>Готовность к развитию</h3>
+              <p>Концепт легко расширяется до полноценного сайта с личным кабинетом, врачами, акциями и SEO-страницами.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" id="services">
+          <div class="section-heading">
+            <p class="eyebrow">Основные направления</p>
+            <h2>Ключевые исследования вынесены в понятные сервисные карточки</h2>
+            <p>
+              Вместо перегруженного списка пациент сразу видит самые востребованные категории и базовый
+              ценовой ориентир.
+            </p>
+          </div>
+
+          <div class="service-grid">
+            <article class="service-card">
+              <p class="service-price">от 5 900 ₽</p>
+              <h3>Головной мозг</h3>
+              <p>Структура и сосудистые программы</p>
+            </article>
+            <article class="service-card">
+              <p class="service-price">от 5 900 ₽</p>
+              <h3>Позвоночник</h3>
+              <p>Шейный, грудной, пояснично-крестцовый отделы</p>
+            </article>
+            <article class="service-card">
+              <p class="service-price">от 5 900 ₽</p>
+              <h3>Суставы</h3>
+              <p>Плечевой, коленный, тазобедренные суставы</p>
+            </article>
+            <article class="service-card">
+              <p class="service-price">от 5 900 ₽</p>
+              <h3>МР-ангиография</h3>
+              <p>Артерии головы и шеи</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section equipment-section" id="equipment">
+          <div class="section-heading">
+            <p class="eyebrow">Преимущества оборудования</p>
+            <h2>Открытый томограф стоит показать как главный аргумент центра</h2>
+            <p>
+              На исходном сайте это сильная сторона. В новой версии она становится отдельным продающим
+              блоком с акцентом на комфорт и качество диагностики.
+            </p>
+          </div>
+
+          <div class="equipment-layout">
+            <div class="equipment-panel">
+              <span class="panel-label">Hitachi Aperto 0,4 Тл</span>
+              <h3>Технологичный и более комфортный формат МР-обследования</h3>
+              <ul class="feature-list">
+                <li>Открытый томограф Hitachi Aperto 0,4 Тл с панорамным доступом 320°</li>
+                <li>Подходит пациентам, которым тяжело проходить исследование в закрытом аппарате</li>
+                <li>Высокая четкость изображений за короткое время обследования</li>
+                <li>Комфортные условия для детей и тревожных пациентов без лишнего стресса</li>
+              </ul>
+            </div>
+
+            <aside class="quote-card">
+              <p>
+                Такой блок особенно важен для руководителя: он сразу показывает, как перевести факты со
+                старого сайта в сильную маркетинговую коммуникацию без потери медицинской серьёзности.
+              </p>
+            </aside>
+          </div>
+        </section>
+
+        <section class="section prices-section" id="prices">
+          <div class="section-heading">
+            <p class="eyebrow">Ценовой ориентир</p>
+            <h2>Прайс можно подать компактно и без ощущения бюрократии</h2>
+            <p>Для демо сохранены реальные ориентиры с текущего сайта, чтобы руководитель видел практический подход.</p>
+          </div>
+
+          <div class="price-table" role="table" aria-label="Примеры цен на МРТ">
+            <div class="price-row" role="row">
+              <span role="cell">Головной мозг</span>
+              <strong role="cell">5 900 ₽</strong>
+            </div>
+            <div class="price-row" role="row">
+              <span role="cell">Артерии головного мозга</span>
+              <strong role="cell">5 900 ₽</strong>
+            </div>
+            <div class="price-row" role="row">
+              <span role="cell">Шейный, грудной, пояснично-крестцовый отделы</span>
+              <strong role="cell">5 900 ₽</strong>
+            </div>
+            <div class="price-row" role="row">
+              <span role="cell">Суставы</span>
+              <strong role="cell">5 900 ₽</strong>
+            </div>
+            <div class="price-row" role="row">
+              <span role="cell">Повторная запись на диск</span>
+              <strong role="cell">800 ₽</strong>
+            </div>
+            <div class="price-row" role="row">
+              <span role="cell">Запись на флеш-карту</span>
+              <strong role="cell">400 ₽</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="section workflow-section">
+          <div class="section-heading compact">
+            <p class="eyebrow">Путь пациента</p>
+            <h2>Четкий сценарий записи помогает конверсии и на десктопе, и на мобильном</h2>
+          </div>
+
+          <div class="steps-grid">
+            <article class="step-card">
+              <span>01</span>
+              <p>Оставьте заявку на сайте или позвоните в центр</p>
+            </article>
+            <article class="step-card">
+              <span>02</span>
+              <p>Администратор уточнит исследование и подберет время</p>
+            </article>
+            <article class="step-card">
+              <span>03</span>
+              <p>Пройдите МРТ в комфортных условиях</p>
+            </article>
+            <article class="step-card">
+              <span>04</span>
+              <p>Получите заключение и запись результатов</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section contact-section" id="contacts">
+          <div class="contact-card-main">
+            <div>
+              <p class="eyebrow">Контакты и запись</p>
+              <h2>Демо уже адаптирован под мобильную версию и готов к следующему этапу развития</h2>
+              <p>
+                В полном проекте сюда можно добавить онлайн-запись, карточки врачей, лицензии, отзывы,
+                карту и SEO-страницы по каждому исследованию.
+              </p>
+            </div>
+
+            <div class="contact-details">
+              <a href="tel:+74132652151">+7 (4132) 65-21-51</a>
+              <a href="tel:+79148523302">+7 (914) 852-33-02</a>
+              <p>г. Магадан, пр-кт Карла Маркса, 63, ТЦ «Северное сияние», вход со двора</p>
+              <p>Режим работы: пн–пт, 9:00–18:00</p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <div class="mobile-cta">
+        <a href="tel:+74132652151">Позвонить</a>
+        <a href="#prices">Цены</a>
+      </div>
+    </div>
   </body>
-  </html>
+ </html>
